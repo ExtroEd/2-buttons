@@ -25,9 +25,6 @@ A wireless quiz buzzer system built on two **ESP32** boards communicating via **
   <img src="docs/schematic.png" alt="Quiz Button Node Wiring Diagram" width="750" />
 </p>
 
-
-> 💡 Place your wiring diagram image at `docs/schematic.png` (or update the `src` path above to match your file).
-
 ### Pinout (`main/hardware_config.h`)
 
 | Function                         | ESP32 Pin | Notes                                                        |
